@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mereuță Claudiu Ionuț — Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2309090b' stroke='%233b82f6' stroke-width='4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%23f4f4f5'>MC</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">KLN <span style="color: #3b82f6;">DESIGN</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+   <!-- HOME / Hero Section cu fundal 3D CAD Mesh pe toată suprafața -->
+    <section id="home" class="hero-wrapper">
+      <canvas id="meshCanvas"></canvas>
+      <div class="hero container">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Mereuță Claudiu Ionuț</h1>
+        <p class="subtitle">Student &bull; Mechanical Engineering, Technology, Innovation</p>
+        <p class="bio">
+          I am a student at the Faculty of Mechanical Engineering and Mechatronics at UNSTPB. 
+          Here I upload all my projects related to 3D design, 3D modeling, rendering, and much more.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS Section -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <span id="project-count" class="count">6 projects shown</span>
+      </div>
+
+      <!-- Butoane de filtrare pe subcategorii -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ftc">FTC Robotics</button>
+        <button class="filter-btn" data-filter="3d-modeling">3D Modeling</button>
+        <button class="filter-btn" data-filter="extra">University &amp; Personal</button>
+      </div>
+
+     <!-- Projects Grid -->
+      <div class="projects-grid">
+        <!-- ================= SUBCATEGORIA 1: FTC ROBOTICS ================= -->
+        <article class="project-card" data-category="ftc">
+          <div class="card-image">
+            <img src="assets/RobotITD.png" alt="FTC Competition Robot — Into The Deep" />
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="project-number">01</span>
+              <span class="category-badge">FTC Robotics</span>
+            </div>
+            <h3>FTC Robot — Into The Deep (Fusion 360)</h3>
+            <p>
+              Full parametric 3D CAD assembly designed in Fusion 360 for the FIRST Tech Challenge. 
+              Features weight-optimized CNC side plates, linear slides, custom gear-driven arm, 
+              and a very fast active intake.
+            </p>
+            <div class="tags">
+              <span>#Fusion 360</span>
+              <span>#FTC Robotics</span>
+              <span>#Parametric CAD</span>
+              <span>#Mechanical Design</span>
+            </div>
+          </div>
+        </article>
+<!-- ================= SUBCATEGORIA 2: 3D MODELING ================= -->
+        <article class="project-card" data-category="3d-modeling">
+          <div class="card-image">
+            <img src="assets/blendermodeling.png" alt="3D Character Scan Cleanup & Quad Retopology in Blender" />
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="project-number">02</span>
+              <span class="category-badge">3D Modeling</span>
+            </div>
+            <h3>3D Scan Cleanup &amp; Quad Retopology (Blender)</h3>
+            <p>
+              Full 3D human character reconstruction in Blender: transformed a dense, noisy triangulated 
+              3D scan mesh into a clean, animation-ready quad-based topology with preserved anatomical 
+              proportions and surface detail.
+            </p>
+            <div class="tags">
+              <span>#Blender</span>
+              <span>#Retopology</span>
+              <span>#3D Scan Cleanup</span>
+              <span>#Character Modeling</span>
+            </div>
+          </div>
+        </article>
+        <!-- ================= SUBCATEGORIA 3: UNIVERSITY & PERSONAL ================= -->
+        <article class="project-card" data-category="extra">
+          <div class="card-image">
+            <img src="assets/compresor.png" alt="Compressor Crank-Slider Mechanism — University CAD Project" />
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="project-number">02</span>
+              <span class="category-badge">University &amp; Personal</span>
+            </div>
+            <h3>Compressor Crank-Slider Mechanism</h3>
+            <p>
+              University mechanical engineering project illustrating the kinematics of a reciprocating 
+              compressor crank-connecting rod mechanism, featuring a cutaway cylinder housing for clear 
+              internal motion visualization.
+            </p>
+            <div class="tags">
+              <span>#University Project</span>
+              <span>#3D CAD</span>
+              <span>#Mechanical Engineering</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    <!-- CONTACT Section -->
+    <section id="contact" class="section container contact-section">
+      <h2>Get in Touch</h2>
+      <p class="contact-desc">
+        Have a question or want to collaborate on a project? Feel free to send me an email or connect via the platforms below.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:ionutmereutac@gmail.com" class="contact-btn primary">Email &mdash; ionutmereutac@gmail.com</a>
+        <a href="https://github.com/MereutaClaudiuIonut" target="_blank" rel="noopener noreferrer" class="contact-btn">GitHub</a>
+        <a href="https://www.linkedin.com/in/ionut-mereuta-96b52429b/" target="_blank" rel="noopener noreferrer" class="contact-btn">LinkedIn</a>
+        <a href="https://www.instagram.com/mereuta.nl/" target="_blank" rel="noopener noreferrer" class="contact-btn">Instagram</a>
+        <a href="cv.pdf" target="_blank" class="contact-btn">View Resume (PDF)</a>
+      </div>
+    </section>
+
+  <footer class="footer container">
+    <p>&copy; 2026 Mereuță Claudiu Ionuț. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Filtrare proiecte pe subcategorii (All, FTC, 3D Modeling, University & Personal)
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+    const projectCount = document.getElementById("project-count");
+
+    function updateProjectCount(visibleCount) {
+      if (projectCount) {
+        projectCount.textContent =
+          visibleCount === 1
+            ? "1 project shown"
+            : `${visibleCount} projects shown`;
+      }
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filter = btn.getAttribute("data-filter");
+        let visible = 0;
+
+        projectCards.forEach((card) => {
+          const category = card.getAttribute("data-category");
+          if (filter === "all" || category === filter) {
+            card.style.display = "flex";
+            visible++;
+          } else {
+            card.style.display = "none";
+          }
+        });
+
+        updateProjectCount(visible);
+      });
+    });
+
+    updateProjectCount(projectCards.length);
+
+    // Interactive 3D CAD Mesh Animation pe toată secțiunea Home
+    const canvas = document.getElementById("meshCanvas");
+    const heroSection = document.getElementById("home");
+    const ctx = canvas.getContext("2d");
+
+    let points = [];
+    const maxPoints = 110;
+    const connectDistance = 145;
+    const mouse = { x: null, y: null, radius: 160 };
+
+    heroSection.addEventListener("mousemove", (e) => {
+      const rect = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - rect.left;
+      mouse.y = e.clientY - rect.top;
+    });
+
+    heroSection.addEventListener("mouseleave", () => {
+      mouse.x = null;
+      mouse.y = null;
+    });
+
+    function resizeCanvas() {
+      canvas.width = heroSection.clientWidth;
+      canvas.height = heroSection.clientHeight;
+      points = [];
+      for (let i = 0; i < maxPoints; i++) {
+        points.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.55,
+          vy: (Math.random() - 0.5) * 0.55,
+          radius: Math.random() * 1.8 + 1.2
+        });
+      }
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      points.forEach((p) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+        if (mouse.x !== null && mouse.y !== null) {
+          const dx = mouse.x - p.x;
+          const dy = mouse.y - p.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < mouse.radius) {
+            const force = (mouse.radius - dist) / mouse.radius;
+            p.x -= dx * force * 0.04;
+            p.y -= dy * force * 0.04;
+          }
+        }
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(147, 197, 253, 0.75)";
+        ctx.fill();
+      });
+
+      for (let i = 0; i < points.length; i++) {
+        for (let j = i + 1; j < points.length; j++) {
+          const dx = points[i].x - points[j].x;
+          const dy = points[i].y - points[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < connectDistance) {
+            const alpha = (1 - dist / connectDistance) * 0.45;
+            ctx.beginPath();
+            ctx.moveTo(points[i].x, points[i].y);
+            ctx.lineTo(points[j].x, points[j].y);
+            ctx.strokeStyle = `rgba(59, 130, 246, ${alpha})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+    animate();
+  </script>
+</body>
+</html>
