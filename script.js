@@ -24,11 +24,21 @@ if (canvas) {
     radius: 150
   };
 
-  canvas.addEventListener("mousemove", (e) => {
-    const rect = canvas.getBoundingClientRect();
+  window.addEventListener("mousemove", (e) => {
+  const rect = canvas.getBoundingClientRect();
+  if (
+    e.clientX >= rect.left &&
+    e.clientX <= rect.right &&
+    e.clientY >= rect.top &&
+    e.clientY <= rect.bottom
+  ) {
     mouse.x = e.clientX - rect.left;
     mouse.y = e.clientY - rect.top;
-  });
+  } else {
+    mouse.x = null;
+    mouse.y = null;
+  }
+});
 
   canvas.addEventListener("mouseleave", () => {
     mouse.x = null;
